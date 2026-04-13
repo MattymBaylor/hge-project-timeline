@@ -134,7 +134,7 @@ function getMonth(d) { return d.substring(0, 7); }
 
 function App() {
   const [groupBy, setGroupBy] = useState("month");
-  const [expandedGroups, setExpandedGroups] = useState({});
+  const [expandedGroups, setExpandedGroups] = useState({"2025-04":true,"2025-06":true,"2025-07":true,"2025-08":true});
   const [expandedItem, setExpandedItem] = useState(null);
   const [statusFilter, setStatusFilter] = useState("all");
   const [searchText, setSearchText] = useState("");
@@ -432,7 +432,6 @@ function App() {
     </div>
   );
 }
-
 
 ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(App));
 </script>
